@@ -1,0 +1,5345 @@
+{
+  "schema": 1,
+  "modelId": "tong-ying-tym5121ev-6150",
+  "values": {
+    "length": 11.64,
+    "width": 2.5,
+    "height": 3.345,
+    "wheelbase": 6.15,
+    "frontOverhang": 2.5,
+    "wheelRadius": 0.49,
+    "track": 2.03
+  },
+  "parts": [
+    {
+      "id": "assembly-body",
+      "name": "車身",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        0,
+        2.2075,
+        2.83
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "lower",
+      "name": "下車身／真實輪拱",
+      "geometry": "busSide",
+      "position": [
+        0,
+        -1.3325,
+        -4.440892098500626e-16
+      ],
+      "size": [
+        2.46,
+        1.1099999999999999,
+        11.54
+      ],
+      "color": "#ed681b",
+      "geometryData": {
+        "points": [
+          [
+            -2.9400000000000004,
+            0.32
+          ],
+          [
+            -0.59,
+            0.32
+          ],
+          [
+            -0.59,
+            0.49
+          ],
+          [
+            -0.578663315437906,
+            0.6051032899895159
+          ],
+          [
+            -0.5450889241816591,
+            0.715783225095403
+          ],
+          [
+            -0.49056707125850174,
+            0.8177864374815653
+          ],
+          [
+            -0.417193000900063,
+            0.907193000900063
+          ],
+          [
+            -0.32778643748156516,
+            0.9805670712585017
+          ],
+          [
+            -0.22578322509540294,
+            1.0350889241816592
+          ],
+          [
+            -0.11510328998951563,
+            1.068663315437906
+          ],
+          [
+            3.612708057484692e-17,
+            1.08
+          ],
+          [
+            0.1151032899895157,
+            1.068663315437906
+          ],
+          [
+            0.225783225095403,
+            1.0350889241816592
+          ],
+          [
+            0.3277864374815652,
+            0.9805670712585017
+          ],
+          [
+            0.41719300090006306,
+            0.907193000900063
+          ],
+          [
+            0.49056707125850174,
+            0.8177864374815652
+          ],
+          [
+            0.5450889241816591,
+            0.7157832250954029
+          ],
+          [
+            0.578663315437906,
+            0.6051032899895158
+          ],
+          [
+            0.59,
+            0.49
+          ],
+          [
+            0.59,
+            0.32
+          ],
+          [
+            5.5600000000000005,
+            0.32
+          ],
+          [
+            5.5600000000000005,
+            0.49
+          ],
+          [
+            5.571336684562095,
+            0.6051032899895159
+          ],
+          [
+            5.604911075818341,
+            0.715783225095403
+          ],
+          [
+            5.659432928741499,
+            0.8177864374815653
+          ],
+          [
+            5.732806999099937,
+            0.907193000900063
+          ],
+          [
+            5.822213562518435,
+            0.9805670712585017
+          ],
+          [
+            5.924216774904598,
+            1.0350889241816592
+          ],
+          [
+            6.034896710010485,
+            1.068663315437906
+          ],
+          [
+            6.15,
+            1.08
+          ],
+          [
+            6.265103289989516,
+            1.068663315437906
+          ],
+          [
+            6.375783225095403,
+            1.0350889241816592
+          ],
+          [
+            6.477786437481566,
+            0.9805670712585017
+          ],
+          [
+            6.567193000900064,
+            0.907193000900063
+          ],
+          [
+            6.640567071258502,
+            0.8177864374815652
+          ],
+          [
+            6.695088924181659,
+            0.7157832250954029
+          ],
+          [
+            6.728663315437906,
+            0.6051032899895158
+          ],
+          [
+            6.74,
+            0.49
+          ],
+          [
+            6.74,
+            0.32
+          ],
+          [
+            8.6,
+            0.32
+          ],
+          [
+            8.6,
+            1.43
+          ],
+          [
+            -2.9400000000000004,
+            1.43
+          ]
+        ]
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "upper",
+      "name": "車身上部",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        2.43,
+        1.5550000000000004,
+        11.540000000000001
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "roofline",
+      "name": "白色車頂邊緣",
+      "geometry": "box",
+      "position": [
+        0,
+        0.7425000000000002,
+        0
+      ],
+      "size": [
+        2.475,
+        0.12,
+        11.56
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "floor",
+      "name": "低地板底盤",
+      "geometry": "box",
+      "position": [
+        0,
+        -1.8375,
+        0
+      ],
+      "size": [
+        2.3,
+        0.15,
+        11.42
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "assembly-windowsR",
+      "name": "右側車窗",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        -1.231,
+        2.1075,
+        -2.225
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "Rwindow0",
+      "name": "深色側窗 0",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        1.25
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsR"
+    },
+    {
+      "id": "Rrail0",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        -0.006999999999999895,
+        -0.6875,
+        0
+      ],
+      "size": [
+        0.026,
+        0.048,
+        1.25
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsR"
+    },
+    {
+      "id": "Rwindow1",
+      "name": "深色側窗 1",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        2.125
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        2.92
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsR"
+    },
+    {
+      "id": "Rrail1",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        -0.006999999999999895,
+        -0.6875,
+        2.125
+      ],
+      "size": [
+        0.026,
+        0.048,
+        2.92
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsR"
+    },
+    {
+      "id": "Rwindow2",
+      "name": "深色側窗 2",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        5.745
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        1.3600000000000003
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsR"
+    },
+    {
+      "id": "Rrail2",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        -0.006999999999999895,
+        -0.6875,
+        5.745
+      ],
+      "size": [
+        0.026,
+        0.048,
+        1.3600000000000003
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsR"
+    },
+    {
+      "id": "Rwindow3",
+      "name": "深色側窗 3",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        7.710000000000001
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        2.4700000000000006
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsR"
+    },
+    {
+      "id": "Rrail3",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        -0.006999999999999895,
+        -0.6875,
+        7.710000000000001
+      ],
+      "size": [
+        0.026,
+        0.048,
+        2.4700000000000006
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsR"
+    },
+    {
+      "id": "assembly-door0",
+      "name": "中門",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        -1.238,
+        1.51,
+        2.0999999999999996
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "door0",
+      "name": "雙片氣動門 中門",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.045,
+        2.31,
+        1.3599999999999999
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door0"
+    },
+    {
+      "id": "doorGlass00",
+      "name": "門玻璃 00",
+      "geometry": "box",
+      "position": [
+        -0.016999999999999904,
+        0.26,
+        -0.33999999999999986
+      ],
+      "size": [
+        0.018,
+        1.67,
+        0.58
+      ],
+      "color": "#263a40",
+      "roughness": 0.19,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door0"
+    },
+    {
+      "id": "doorKick00",
+      "name": "門下護板",
+      "geometry": "box",
+      "position": [
+        -0.016999999999999904,
+        -0.96,
+        -0.33999999999999986
+      ],
+      "size": [
+        0.022,
+        0.34,
+        0.59
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door0"
+    },
+    {
+      "id": "doorBar00",
+      "name": "門框橫桿",
+      "geometry": "box",
+      "position": [
+        -0.026000000000000023,
+        -0.32000000000000006,
+        -0.33999999999999986
+      ],
+      "size": [
+        0.016,
+        0.045,
+        0.59
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door0"
+    },
+    {
+      "id": "doorGlass01",
+      "name": "門玻璃 01",
+      "geometry": "box",
+      "position": [
+        -0.016999999999999904,
+        0.26,
+        0.3400000000000003
+      ],
+      "size": [
+        0.018,
+        1.67,
+        0.58
+      ],
+      "color": "#263a40",
+      "roughness": 0.19,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door0"
+    },
+    {
+      "id": "doorKick01",
+      "name": "門下護板",
+      "geometry": "box",
+      "position": [
+        -0.016999999999999904,
+        -0.96,
+        0.3400000000000003
+      ],
+      "size": [
+        0.022,
+        0.34,
+        0.59
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door0"
+    },
+    {
+      "id": "doorBar01",
+      "name": "門框橫桿",
+      "geometry": "box",
+      "position": [
+        -0.026000000000000023,
+        -0.32000000000000006,
+        0.3400000000000003
+      ],
+      "size": [
+        0.016,
+        0.045,
+        0.59
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door0"
+    },
+    {
+      "id": "doorStep0",
+      "name": "門檻",
+      "geometry": "box",
+      "position": [
+        0,
+        -1.17,
+        0
+      ],
+      "size": [
+        0.06,
+        0.08,
+        1.3599999999999999
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door0"
+    },
+    {
+      "id": "assembly-door1",
+      "name": "前門",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        -1.238,
+        1.51,
+        7.665000000000001
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "door1",
+      "name": "雙片氣動門 前門",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.045,
+        2.31,
+        1.7300000000000004
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door1"
+    },
+    {
+      "id": "doorGlass10",
+      "name": "門玻璃 10",
+      "geometry": "box",
+      "position": [
+        -0.016999999999999904,
+        0.26,
+        -0.4325000000000001
+      ],
+      "size": [
+        0.018,
+        1.67,
+        0.7650000000000002
+      ],
+      "color": "#263a40",
+      "roughness": 0.19,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door1"
+    },
+    {
+      "id": "doorKick10",
+      "name": "門下護板",
+      "geometry": "box",
+      "position": [
+        -0.016999999999999904,
+        -0.96,
+        -0.4325000000000001
+      ],
+      "size": [
+        0.022,
+        0.34,
+        0.7750000000000002
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door1"
+    },
+    {
+      "id": "doorBar10",
+      "name": "門框橫桿",
+      "geometry": "box",
+      "position": [
+        -0.026000000000000023,
+        -0.32000000000000006,
+        -0.4325000000000001
+      ],
+      "size": [
+        0.016,
+        0.045,
+        0.7750000000000002
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door1"
+    },
+    {
+      "id": "doorGlass11",
+      "name": "門玻璃 11",
+      "geometry": "box",
+      "position": [
+        -0.016999999999999904,
+        0.26,
+        0.4324999999999992
+      ],
+      "size": [
+        0.018,
+        1.67,
+        0.7650000000000002
+      ],
+      "color": "#263a40",
+      "roughness": 0.19,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door1"
+    },
+    {
+      "id": "doorKick11",
+      "name": "門下護板",
+      "geometry": "box",
+      "position": [
+        -0.016999999999999904,
+        -0.96,
+        0.4324999999999992
+      ],
+      "size": [
+        0.022,
+        0.34,
+        0.7750000000000002
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door1"
+    },
+    {
+      "id": "doorBar11",
+      "name": "門框橫桿",
+      "geometry": "box",
+      "position": [
+        -0.026000000000000023,
+        -0.32000000000000006,
+        0.4324999999999992
+      ],
+      "size": [
+        0.016,
+        0.045,
+        0.7750000000000002
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door1"
+    },
+    {
+      "id": "doorStep1",
+      "name": "門檻",
+      "geometry": "box",
+      "position": [
+        0,
+        -1.17,
+        0
+      ],
+      "size": [
+        0.06,
+        0.08,
+        1.7300000000000004
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-door1"
+    },
+    {
+      "id": "RrearGray",
+      "name": "銀灰車尾斜色帶",
+      "geometry": "busSide",
+      "position": [
+        -1.245,
+        -1.1375000000000002,
+        -3.62
+      ],
+      "size": [
+        0.018,
+        0.6799999999999999,
+        4.32
+      ],
+      "color": "#a4adb4",
+      "geometryData": {
+        "points": [
+          [
+            -2.95,
+            1.41
+          ],
+          [
+            1.37,
+            1.41
+          ],
+          [
+            1.37,
+            1.09
+          ],
+          [
+            0.65,
+            0.73
+          ],
+          [
+            0.58,
+            0.98
+          ],
+          [
+            0.28,
+            1.1
+          ],
+          [
+            -0.28,
+            1.1
+          ],
+          [
+            -0.58,
+            0.95
+          ],
+          [
+            -1.05,
+            0.73
+          ],
+          [
+            -2.95,
+            1.3
+          ]
+        ]
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "RfrontGray",
+      "name": "前部銀灰腰線",
+      "geometry": "busSide",
+      "position": [
+        -1.245,
+        -0.8875000000000002,
+        1.9450000000000003
+      ],
+      "size": [
+        0.018,
+        0.17999999999999994,
+        3.8900000000000006
+      ],
+      "color": "#a4adb4",
+      "geometryData": {
+        "points": [
+          [
+            2.83,
+            1.41
+          ],
+          [
+            6.720000000000001,
+            1.41
+          ],
+          [
+            6.720000000000001,
+            1.23
+          ],
+          [
+            2.83,
+            1.23
+          ]
+        ]
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Roperator",
+      "name": "臺北客運",
+      "geometry": "busText",
+      "position": [
+        -1.258,
+        0.3424999999999998,
+        -5.18
+      ],
+      "size": [
+        0.87,
+        0.23,
+        0.005
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "geometryData": {
+        "text": "臺北客運"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Rfleet",
+      "name": "車號",
+      "geometry": "busText",
+      "position": [
+        -1.258,
+        -0.08749999999999991,
+        -5.18
+      ],
+      "size": [
+        0.83,
+        0.17,
+        0.005
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "geometryData": {
+        "text": "EAL-2572"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Rev",
+      "name": "EV BUS 字樣",
+      "geometry": "busText",
+      "position": [
+        -1.258,
+        -1.3775,
+        1.33
+      ],
+      "size": [
+        2.22,
+        0.43,
+        0.005
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "geometryData": {
+        "text": "EV BUS"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Rzero",
+      "name": "ZERO EMISSION 字樣",
+      "geometry": "busText",
+      "position": [
+        -1.258,
+        -0.9175,
+        -4.37
+      ],
+      "size": [
+        2.15,
+        0.14,
+        0.005
+      ],
+      "color": "#ed681b",
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "geometryData": {
+        "text": "ZERO EMISSION"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Rmarker0",
+      "name": "側邊反光標記",
+      "geometry": "box",
+      "position": [
+        -1.258,
+        -1.7175,
+        -5.470000000000001
+      ],
+      "size": [
+        0.024,
+        0.075,
+        0.16
+      ],
+      "color": "#f7b84a",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Rmarker1",
+      "name": "側邊反光標記",
+      "geometry": "box",
+      "position": [
+        -1.258,
+        -1.7175,
+        4.440892098500626e-16
+      ],
+      "size": [
+        0.024,
+        0.075,
+        0.16
+      ],
+      "color": "#f7b84a",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Rmarker2",
+      "name": "側邊反光標記",
+      "geometry": "box",
+      "position": [
+        -1.258,
+        -1.7175,
+        5.470000000000001
+      ],
+      "size": [
+        0.024,
+        0.075,
+        0.16
+      ],
+      "color": "#f7b84a",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "assembly-wheelR0",
+      "name": "右後車輪",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        -1.015,
+        0.49,
+        0
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "Rtire0",
+      "name": "輪胎",
+      "geometry": "cylinder",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.98,
+        0.285,
+        0.98
+      ],
+      "color": "#202225",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "roughness": 0.95,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rrim0",
+      "name": "鋁圈",
+      "geometry": "cylinder",
+      "position": [
+        -0.1459999999999999,
+        0,
+        0
+      ],
+      "size": [
+        0.6713,
+        0.045,
+        0.6713
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "metalness": 0.65,
+      "roughness": 0.3,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rhub0",
+      "name": "輪轂",
+      "geometry": "cylinder",
+      "position": [
+        -0.17399999999999993,
+        0,
+        0
+      ],
+      "size": [
+        0.33809999999999996,
+        0.035,
+        0.33809999999999996
+      ],
+      "color": "#616970",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "metalness": 0.55,
+      "opacity": 1,
+      "roughness": 0.65,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rlug00",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0,
+        0.21559999999999999
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rlug01",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0.15245222202381958,
+        0.15245222202381964
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rlug02",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0.2156,
+        1.3201692494808469e-17
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rlug03",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0.15245222202381958,
+        -0.1524522220238196
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rlug04",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0,
+        -0.21559999999999999
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rlug05",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        -0.15245222202381958,
+        -0.15245222202381967
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rlug06",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        -0.2156,
+        -3.9605077484425405e-17
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "Rlug07",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        -0.1524522220238197,
+        0.15245222202381958
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR0"
+    },
+    {
+      "id": "assembly-wheelR1",
+      "name": "右前車輪",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        -1.015,
+        0.49,
+        6.15
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "Rtire1",
+      "name": "輪胎",
+      "geometry": "cylinder",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.98,
+        0.285,
+        0.98
+      ],
+      "color": "#202225",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "roughness": 0.95,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rrim1",
+      "name": "鋁圈",
+      "geometry": "cylinder",
+      "position": [
+        -0.1459999999999999,
+        0,
+        0
+      ],
+      "size": [
+        0.6713,
+        0.045,
+        0.6713
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "metalness": 0.65,
+      "roughness": 0.3,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rhub1",
+      "name": "輪轂",
+      "geometry": "cylinder",
+      "position": [
+        -0.17399999999999993,
+        0,
+        0
+      ],
+      "size": [
+        0.33809999999999996,
+        0.035,
+        0.33809999999999996
+      ],
+      "color": "#616970",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "metalness": 0.55,
+      "opacity": 1,
+      "roughness": 0.65,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rlug10",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0,
+        0.21560000000000024
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rlug11",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0.15245222202381958,
+        0.15245222202382003
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rlug12",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0.2156,
+        0
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rlug13",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0.15245222202381958,
+        -0.15245222202382003
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rlug14",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        0,
+        -0.21560000000000024
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rlug15",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        -0.15245222202381958,
+        -0.15245222202382003
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rlug16",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        -0.2156,
+        0
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "Rlug17",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        -0.19399999999999995,
+        -0.1524522220238197,
+        0.15245222202382003
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelR1"
+    },
+    {
+      "id": "assembly-windowsL",
+      "name": "左側車窗",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        1.231,
+        2.1075,
+        -2.225
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "Lwindow0",
+      "name": "深色側窗 0",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        1.25
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lrail0",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        0.006999999999999895,
+        -0.6875,
+        0
+      ],
+      "size": [
+        0.026,
+        0.048,
+        1.25
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lwindow1",
+      "name": "深色側窗 1",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        1.385
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        1.44
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lrail1",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        0.006999999999999895,
+        -0.6875,
+        1.385
+      ],
+      "size": [
+        0.026,
+        0.048,
+        1.44
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lwindow2",
+      "name": "深色側窗 2",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        2.88
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        1.45
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lrail2",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        0.006999999999999895,
+        -0.6875,
+        2.88
+      ],
+      "size": [
+        0.026,
+        0.048,
+        1.45
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lwindow3",
+      "name": "深色側窗 3",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        4.385
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        1.4600000000000002
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lrail3",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        0.006999999999999895,
+        -0.6875,
+        4.385
+      ],
+      "size": [
+        0.026,
+        0.048,
+        1.4600000000000002
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lwindow4",
+      "name": "深色側窗 4",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        5.890000000000001
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        1.4499999999999997
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lrail4",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        0.006999999999999895,
+        -0.6875,
+        5.890000000000001
+      ],
+      "size": [
+        0.026,
+        0.048,
+        1.4499999999999997
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lwindow5",
+      "name": "深色側窗 5",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        7.390000000000001
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        1.4499999999999993
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lrail5",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        0.006999999999999895,
+        -0.6875,
+        7.390000000000001
+      ],
+      "size": [
+        0.026,
+        0.048,
+        1.4499999999999993
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lwindow6",
+      "name": "深色側窗 6",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        9.435
+      ],
+      "size": [
+        0.025,
+        1.3750000000000004,
+        2.54
+      ],
+      "color": "#263a40",
+      "roughness": 0.21,
+      "metalness": 0.15,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "Lrail6",
+      "name": "車窗下框",
+      "geometry": "box",
+      "position": [
+        0.006999999999999895,
+        -0.6875,
+        9.435
+      ],
+      "size": [
+        0.026,
+        0.048,
+        2.54
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windowsL"
+    },
+    {
+      "id": "LrearGray",
+      "name": "銀灰車尾斜色帶",
+      "geometry": "busSide",
+      "position": [
+        1.245,
+        -1.1375000000000002,
+        -3.62
+      ],
+      "size": [
+        0.018,
+        0.6799999999999999,
+        4.32
+      ],
+      "color": "#a4adb4",
+      "geometryData": {
+        "points": [
+          [
+            -2.95,
+            1.41
+          ],
+          [
+            1.37,
+            1.41
+          ],
+          [
+            1.37,
+            1.09
+          ],
+          [
+            0.65,
+            0.73
+          ],
+          [
+            0.58,
+            0.98
+          ],
+          [
+            0.28,
+            1.1
+          ],
+          [
+            -0.28,
+            1.1
+          ],
+          [
+            -0.58,
+            0.95
+          ],
+          [
+            -1.05,
+            0.73
+          ],
+          [
+            -2.95,
+            1.3
+          ]
+        ]
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "LfrontGray",
+      "name": "前部銀灰腰線",
+      "geometry": "busSide",
+      "position": [
+        1.245,
+        -0.8875000000000002,
+        1.9450000000000003
+      ],
+      "size": [
+        0.018,
+        0.17999999999999994,
+        3.8900000000000006
+      ],
+      "color": "#a4adb4",
+      "geometryData": {
+        "points": [
+          [
+            2.83,
+            1.41
+          ],
+          [
+            6.720000000000001,
+            1.41
+          ],
+          [
+            6.720000000000001,
+            1.23
+          ],
+          [
+            2.83,
+            1.23
+          ]
+        ]
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Loperator",
+      "name": "臺北客運",
+      "geometry": "busText",
+      "position": [
+        1.258,
+        0.3424999999999998,
+        -5.18
+      ],
+      "size": [
+        0.87,
+        0.23,
+        0.005
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "geometryData": {
+        "text": "臺北客運"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Lfleet",
+      "name": "車號",
+      "geometry": "busText",
+      "position": [
+        1.258,
+        -0.08749999999999991,
+        -5.18
+      ],
+      "size": [
+        0.83,
+        0.17,
+        0.005
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "geometryData": {
+        "text": "EAL-2572"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Lev",
+      "name": "EV BUS 字樣",
+      "geometry": "busText",
+      "position": [
+        1.258,
+        -1.3775,
+        1.33
+      ],
+      "size": [
+        2.22,
+        0.43,
+        0.005
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "geometryData": {
+        "text": "EV BUS"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Lzero",
+      "name": "ZERO EMISSION 字樣",
+      "geometry": "busText",
+      "position": [
+        1.258,
+        -0.9175,
+        -4.37
+      ],
+      "size": [
+        2.15,
+        0.14,
+        0.005
+      ],
+      "color": "#ed681b",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "geometryData": {
+        "text": "ZERO EMISSION"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Lmarker0",
+      "name": "側邊反光標記",
+      "geometry": "box",
+      "position": [
+        1.258,
+        -1.7175,
+        -5.470000000000001
+      ],
+      "size": [
+        0.024,
+        0.075,
+        0.16
+      ],
+      "color": "#f7b84a",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Lmarker1",
+      "name": "側邊反光標記",
+      "geometry": "box",
+      "position": [
+        1.258,
+        -1.7175,
+        4.440892098500626e-16
+      ],
+      "size": [
+        0.024,
+        0.075,
+        0.16
+      ],
+      "color": "#f7b84a",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "Lmarker2",
+      "name": "側邊反光標記",
+      "geometry": "box",
+      "position": [
+        1.258,
+        -1.7175,
+        5.470000000000001
+      ],
+      "size": [
+        0.024,
+        0.075,
+        0.16
+      ],
+      "color": "#f7b84a",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-body"
+    },
+    {
+      "id": "assembly-wheelL0",
+      "name": "左後車輪",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        1.015,
+        0.49,
+        0
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "Ltire0",
+      "name": "輪胎",
+      "geometry": "cylinder",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.98,
+        0.285,
+        0.98
+      ],
+      "color": "#202225",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "roughness": 0.95,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Lrim0",
+      "name": "鋁圈",
+      "geometry": "cylinder",
+      "position": [
+        0.1459999999999999,
+        0,
+        0
+      ],
+      "size": [
+        0.6713,
+        0.045,
+        0.6713
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "metalness": 0.65,
+      "roughness": 0.3,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Lhub0",
+      "name": "輪轂",
+      "geometry": "cylinder",
+      "position": [
+        0.17399999999999993,
+        0,
+        0
+      ],
+      "size": [
+        0.33809999999999996,
+        0.035,
+        0.33809999999999996
+      ],
+      "color": "#616970",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "metalness": 0.55,
+      "opacity": 1,
+      "roughness": 0.65,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Llug00",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0,
+        0.21559999999999999
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Llug01",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0.15245222202381958,
+        0.15245222202381964
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Llug02",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0.2156,
+        1.3201692494808469e-17
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Llug03",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0.15245222202381958,
+        -0.1524522220238196
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Llug04",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0,
+        -0.21559999999999999
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Llug05",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        -0.15245222202381958,
+        -0.15245222202381967
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Llug06",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        -0.2156,
+        -3.9605077484425405e-17
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "Llug07",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        -0.1524522220238197,
+        0.15245222202381958
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL0"
+    },
+    {
+      "id": "assembly-wheelL1",
+      "name": "左前車輪",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        1.015,
+        0.49,
+        6.15
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "Ltire1",
+      "name": "輪胎",
+      "geometry": "cylinder",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.98,
+        0.285,
+        0.98
+      ],
+      "color": "#202225",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "roughness": 0.95,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Lrim1",
+      "name": "鋁圈",
+      "geometry": "cylinder",
+      "position": [
+        0.1459999999999999,
+        0,
+        0
+      ],
+      "size": [
+        0.6713,
+        0.045,
+        0.6713
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "metalness": 0.65,
+      "roughness": 0.3,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Lhub1",
+      "name": "輪轂",
+      "geometry": "cylinder",
+      "position": [
+        0.17399999999999993,
+        0,
+        0
+      ],
+      "size": [
+        0.33809999999999996,
+        0.035,
+        0.33809999999999996
+      ],
+      "color": "#616970",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "metalness": 0.55,
+      "opacity": 1,
+      "roughness": 0.65,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Llug10",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0,
+        0.21560000000000024
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Llug11",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0.15245222202381958,
+        0.15245222202382003
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Llug12",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0.2156,
+        0
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Llug13",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0.15245222202381958,
+        -0.15245222202382003
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Llug14",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        0,
+        -0.21560000000000024
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Llug15",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        -0.15245222202381958,
+        -0.15245222202382003
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Llug16",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        -0.2156,
+        0
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "Llug17",
+      "name": "輪圈螺栓",
+      "geometry": "cylinder",
+      "position": [
+        0.19399999999999995,
+        -0.1524522220238197,
+        0.15245222202382003
+      ],
+      "size": [
+        0.042,
+        0.025,
+        0.042
+      ],
+      "color": "#32383b",
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-wheelL1"
+    },
+    {
+      "id": "assembly-front",
+      "name": "前車身",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        0,
+        0.83,
+        8.57
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "frontNose",
+      "name": "白色前保桿／鼻罩",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        2.44,
+        0.99,
+        0.16
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-front"
+    },
+    {
+      "id": "frontOrange",
+      "name": "橘色前圓弧飾板",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0.4700000000000001,
+        0.04499999999999993
+      ],
+      "size": [
+        2.31,
+        0.25,
+        0.055
+      ],
+      "color": "#ed681b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-front"
+    },
+    {
+      "id": "assembly-windshield",
+      "name": "擋風玻璃",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        0,
+        2.03,
+        8.615
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "windshield",
+      "name": "前擋風玻璃",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        2.3,
+        1.15,
+        0.055
+      ],
+      "color": "#263a40",
+      "roughness": 0.14,
+      "metalness": 0.2,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windshield"
+    },
+    {
+      "id": "assembly-sign",
+      "name": "LED 路線牌",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        0,
+        2.76,
+        8.625
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "frontSign",
+      "name": "前方LED黑色路線牌",
+      "geometry": "box",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        2.2199999999999998,
+        0.3,
+        0.035
+      ],
+      "color": "#141824",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-sign"
+    },
+    {
+      "id": "route",
+      "name": "路線號 7",
+      "geometry": "busText",
+      "position": [
+        -0.78,
+        0,
+        0.019000000000000128
+      ],
+      "size": [
+        0.2,
+        0.21,
+        0.005
+      ],
+      "color": "#e7d8ff",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "geometryData": {
+        "text": "7"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-sign"
+    },
+    {
+      "id": "routeType",
+      "name": "路線目的地",
+      "geometry": "busText",
+      "position": [
+        0.18,
+        0,
+        0.019000000000000128
+      ],
+      "size": [
+        1.56,
+        0.18,
+        0.005
+      ],
+      "color": "#d9e5ff",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "geometryData": {
+        "text": "新店-臺北市政府"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-sign"
+    },
+    {
+      "id": "operatorFront",
+      "name": "臺北客運",
+      "geometry": "busText",
+      "position": [
+        0,
+        0.37,
+        0.07899999999999885
+      ],
+      "size": [
+        0.65,
+        0.15,
+        0.005
+      ],
+      "color": "#ed681b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "geometryData": {
+        "text": "臺北客運"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-front"
+    },
+    {
+      "id": "frontWiper1",
+      "name": "雨刷左",
+      "geometry": "box",
+      "position": [
+        -0.47,
+        -0.4399999999999997,
+        0.03599999999999959
+      ],
+      "size": [
+        0.68,
+        0.025,
+        0.018
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        12
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windshield"
+    },
+    {
+      "id": "frontWiper2",
+      "name": "雨刷右",
+      "geometry": "box",
+      "position": [
+        0.47,
+        -0.4399999999999997,
+        0.03599999999999959
+      ],
+      "size": [
+        0.68,
+        0.025,
+        0.018
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        -12
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-windshield"
+    },
+    {
+      "id": "assembly-head-1",
+      "name": "右前車燈",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        -0.88,
+        0.86,
+        8.632
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "headlight-1",
+      "name": "前燈座",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.43,
+        0.32,
+        0.045
+      ],
+      "color": "#657079",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-head-1"
+    },
+    {
+      "id": "lamp-1",
+      "name": "前頭燈",
+      "geometry": "busRounded",
+      "position": [
+        -0.010000000000000009,
+        0.020000000000000018,
+        0.025000000000000355
+      ],
+      "size": [
+        0.25,
+        0.15,
+        0.018
+      ],
+      "color": "#e8eef0",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-head-1"
+    },
+    {
+      "id": "indicator-1",
+      "name": "方向燈",
+      "geometry": "box",
+      "position": [
+        -0.15000000000000002,
+        0.22000000000000008,
+        0.008000000000000895
+      ],
+      "size": [
+        0.16,
+        0.06,
+        0.025
+      ],
+      "color": "#ffb547",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-head-1"
+    },
+    {
+      "id": "assembly-mirror-1",
+      "name": "右後照鏡",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        -1.215,
+        2.13,
+        8.64
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "mirrorArm-1",
+      "name": "後視鏡支架",
+      "geometry": "box",
+      "position": [
+        0.0050000000000001155,
+        0.18999999999999995,
+        -0.054999999999999716
+      ],
+      "size": [
+        0.12,
+        0.065,
+        0.25
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-mirror-1"
+    },
+    {
+      "id": "mirror-1",
+      "name": "後視鏡外殼",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.16,
+        0.35,
+        0.12
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-mirror-1"
+    },
+    {
+      "id": "mirrorGlass-1",
+      "name": "鏡面",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        -0.06700000000000017
+      ],
+      "size": [
+        0.12,
+        0.29,
+        0.012
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-mirror-1"
+    },
+    {
+      "id": "assembly-head1",
+      "name": "左前車燈",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        0.88,
+        0.86,
+        8.632
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "headlight1",
+      "name": "前燈座",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.43,
+        0.32,
+        0.045
+      ],
+      "color": "#657079",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-head1"
+    },
+    {
+      "id": "lamp1",
+      "name": "前頭燈",
+      "geometry": "busRounded",
+      "position": [
+        0.010000000000000009,
+        0.020000000000000018,
+        0.025000000000000355
+      ],
+      "size": [
+        0.25,
+        0.15,
+        0.018
+      ],
+      "color": "#e8eef0",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-head1"
+    },
+    {
+      "id": "indicator1",
+      "name": "方向燈",
+      "geometry": "box",
+      "position": [
+        0.15000000000000002,
+        0.22000000000000008,
+        0.008000000000000895
+      ],
+      "size": [
+        0.16,
+        0.06,
+        0.025
+      ],
+      "color": "#ffb547",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-head1"
+    },
+    {
+      "id": "assembly-mirror1",
+      "name": "左後照鏡",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        1.215,
+        2.13,
+        8.64
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "mirrorArm1",
+      "name": "後視鏡支架",
+      "geometry": "box",
+      "position": [
+        -0.0050000000000001155,
+        0.18999999999999995,
+        -0.054999999999999716
+      ],
+      "size": [
+        0.12,
+        0.065,
+        0.25
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-mirror1"
+    },
+    {
+      "id": "mirror1",
+      "name": "後視鏡外殼",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.16,
+        0.35,
+        0.12
+      ],
+      "color": "#141b20",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-mirror1"
+    },
+    {
+      "id": "mirrorGlass1",
+      "name": "鏡面",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        -0.06700000000000017
+      ],
+      "size": [
+        0.12,
+        0.29,
+        0.012
+      ],
+      "color": "#9ba3a8",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-mirror1"
+    },
+    {
+      "id": "plate",
+      "name": "前牌照",
+      "geometry": "box",
+      "position": [
+        0,
+        -0.35,
+        0.07699999999999996
+      ],
+      "size": [
+        0.4,
+        0.17,
+        0.016
+      ],
+      "color": "#1e6554",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-front"
+    },
+    {
+      "id": "plateText",
+      "name": "EAL-2572",
+      "geometry": "busText",
+      "position": [
+        0,
+        -0.35,
+        0.0860000000000003
+      ],
+      "size": [
+        0.35,
+        0.1,
+        0.005
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "geometryData": {
+        "text": "EAL-2572"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-front"
+    },
+    {
+      "id": "assembly-rear",
+      "name": "後車身",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        0,
+        1,
+        -2.9400000000000004
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "rearPanel",
+      "name": "尾車身",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        2.44,
+        1.27,
+        0.1
+      ],
+      "color": "#ed681b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-rear"
+    },
+    {
+      "id": "rearWindow",
+      "name": "後窗（估算）",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        1.15,
+        -0.02499999999999991
+      ],
+      "size": [
+        2.24,
+        1.12,
+        0.05
+      ],
+      "color": "#263a40",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-rear"
+    },
+    {
+      "id": "rearBumper",
+      "name": "後保桿",
+      "geometry": "box",
+      "position": [
+        0,
+        -0.5900000000000001,
+        -0.02499999999999991
+      ],
+      "size": [
+        2.41,
+        0.18,
+        0.09
+      ],
+      "color": "#a4adb4",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-rear"
+    },
+    {
+      "id": "assembly-tail-1",
+      "name": "右尾燈",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        -1.07,
+        0.94,
+        -2.995
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "tail-1",
+      "name": "尾燈（估算）",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.19,
+        0.43,
+        0.04
+      ],
+      "color": "#aa2426",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-tail-1"
+    },
+    {
+      "id": "reverse-1",
+      "name": "倒車燈",
+      "geometry": "box",
+      "position": [
+        0,
+        -0.20999999999999996,
+        -0.03000000000000025
+      ],
+      "size": [
+        0.12,
+        0.09,
+        0.02
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-tail-1"
+    },
+    {
+      "id": "assembly-tail1",
+      "name": "左尾燈",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        1.07,
+        0.94,
+        -2.995
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "tail1",
+      "name": "尾燈（估算）",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.19,
+        0.43,
+        0.04
+      ],
+      "color": "#aa2426",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-tail1"
+    },
+    {
+      "id": "reverse1",
+      "name": "倒車燈",
+      "geometry": "box",
+      "position": [
+        0,
+        -0.20999999999999996,
+        -0.03000000000000025
+      ],
+      "size": [
+        0.12,
+        0.09,
+        0.02
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-tail1"
+    },
+    {
+      "id": "rearPlate",
+      "name": "後牌照",
+      "geometry": "box",
+      "position": [
+        0,
+        -0.41000000000000003,
+        -0.07499999999999973
+      ],
+      "size": [
+        0.4,
+        0.17,
+        0.02
+      ],
+      "color": "#1e6554",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-rear"
+    },
+    {
+      "id": "rearPlateText",
+      "name": "EAL-2572",
+      "geometry": "busText",
+      "position": [
+        0,
+        -0.41000000000000003,
+        -0.08699999999999974
+      ],
+      "size": [
+        0.35,
+        0.1,
+        0.005
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "geometryData": {
+        "text": "EAL-2572"
+      },
+      "roughness": 0.8,
+      "opacity": 1,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-rear"
+    },
+    {
+      "id": "roofBattery",
+      "name": "車頂後段電池罩",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        3.1650000000000005,
+        -0.5100000000000002
+      ],
+      "size": [
+        2.2,
+        0.36,
+        4.12
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "assembly-ac",
+      "name": "車頂空調",
+      "geometry": "group",
+      "atomic": true,
+      "position": [
+        0,
+        3.1350000000000002,
+        5.8500000000000005
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#aabbcc",
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": null
+    },
+    {
+      "id": "roofAC",
+      "name": "前段空調機罩",
+      "geometry": "busRounded",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        2.18,
+        0.3,
+        4.25
+      ],
+      "color": "#e4e9eb",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_0",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        -1.75
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_0",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        -1.75
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_1",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        -1.4799999999999995
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_1",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        -1.4799999999999995
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_2",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        -1.21
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_2",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        -1.21
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_3",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        -0.9400000000000004
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_3",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        -0.9400000000000004
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_4",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        -0.6699999999999999
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_4",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        -0.6699999999999999
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_5",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        -0.39999999999999947
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_5",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        -0.39999999999999947
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_6",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        -0.1299999999999999
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_6",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        -0.1299999999999999
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_7",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        0.13999999999999968
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_7",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        0.13999999999999968
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_8",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        0.41000000000000014
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_8",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        0.41000000000000014
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_9",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        0.6800000000000006
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_9",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        0.6800000000000006
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_10",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        0.9500000000000002
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_10",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        0.9500000000000002
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_11",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        1.2199999999999998
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_11",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        1.2199999999999998
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent-1_12",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        -1.095,
+        0.010000000000000231,
+        1.4900000000000002
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    },
+    {
+      "id": "acVent1_12",
+      "name": "空調進風孔",
+      "geometry": "box",
+      "position": [
+        1.095,
+        0.010000000000000231,
+        1.4900000000000002
+      ],
+      "size": [
+        0.019,
+        0.11,
+        0.12
+      ],
+      "color": "#69747b",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "opacity": 1,
+      "roughness": 0.65,
+      "metalness": 0,
+      "visible": true,
+      "locked": false,
+      "parent": "assembly-ac"
+    }
+  ],
+  "references": [
+    "reference/EAL-2572_original.png"
+  ]
+}

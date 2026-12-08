@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tong-ying-tym5121ev-6150",
+  "reference": {
+    "manufacturer": "TONG YING 總盈汽車",
+    "model": "TYM5121EV-6150",
+    "year": 2026,
+    "operator": "臺北客運",
+    "plate": "EAL-2572",
+    "fleetPlateRange": "EAL-2562–EAL-2578",
+    "vehicleType": "大型低地板純電動公車",
+    "lengthM": 11.64,
+    "widthM": 2.5,
+    "heightM": 3.345,
+    "wheelbaseM": 6.15,
+    "peakPowerKW": 200,
+    "peakPowerHpApprox": 268,
+    "peakTorqueNm": 2680,
+    "batteryCapacityKWhApprox": 200,
+    "payloadKg": 4300,
+    "passengerSeats": 22,
+    "transmission": "direct-drive (no gearbox)",
+    "doorPositions": [
+      "front",
+      "middle"
+    ],
+    "motorManufacturer": "晟昌機電",
+    "airConditioning": "SPAC 新舒車",
+    "status": "public_secondary_sources_not_oem_certified"
+  },
+  "simulation": {
+    "maxForwardKmh": 80,
+    "maxReverseKmh": 8,
+    "urbanCruiseKmh": [
+      30,
+      50
+    ],
+    "stationApproachKmh": [
+      5,
+      10
+    ],
+    "creepKmh": 3,
+    "normalReverseKmh": [
+      3,
+      5
+    ],
+    "maxEquivalentSteerDeg": 40,
+    "frontOverhangM": 2.5,
+    "rearOverhangM": 2.99,
+    "emptyMassKg": 12000,
+    "accelerationMps2": 1.0,
+    "serviceBrakeDecelerationMps2": 1.8,
+    "emergencyBrakeDecelerationMps2": 4.5,
+    "gears": [
+      "D",
+      "N",
+      "R"
+    ],
+    "trackWidthM": null,
+    "wheelRadiusM": null,
+    "actualMaxSpeedKmh": null,
+    "actualMaxReverseSpeedKmh": null,
+    "actualSteeringAngleDeg": null,
+    "status": "provisional_simulation_defaults_not_measured"
+  },
+  "derivedLowSpeedGeometry": {
+    "equivalentSteeringDeg": 40,
+    "rearAxleCenterRadiusM": 7.3293,
+    "frontAxleCenterRadiusM": 9.5677,
+    "axleCenterOfftrackingM": 2.2384,
+    "bodyOuterFrontCornerRadiusM": 12.183,
+    "bodyOuterRearCornerRadiusM": 9.0854,
+    "bodyInnerSideMinRadiusM": 6.0793,
+    "steadyCircleBodySweptWidthM": 6.1038,
+    "status": "derived_from_provisional_steering_and_overhangs_not_measured",
+    "note": "Axle-center offtracking is not exact inner-wheel difference; tire track width unknown. Steady-circle envelope is not transient tail swing."
+  },
+  "modelCoordinates": {
+    "units": "m",
+    "origin": "rear axle center on ground",
+    "forward": "+Z",
+    "up": "+Y",
+    "right": "-X",
+    "frontAxleZ": 6.15,
+    "rearAxleZ": 0,
+    "bodyMinZ": -2.99,
+    "bodyMaxZ": 8.65,
+    "bodyMinX": -1.25,
+    "bodyMaxX": 1.25,
+    "bodyMinY": 0,
+    "bodyMaxY": 3.345,
+    "note": "Proposed Three.js right-handed vehicle-local convention (+Z forward, -X vehicle right); envelope only, not actual ground clearance. Adapt to existing engine."
+  },
+  "sourceUrls": [
+    "https://zh.wikiversity.org/wiki/臺北客運",
+    "https://ubus.tw/台中客運",
+    "https://zh.wikiversity.org/zh-hant/三重客運"
+  ]
+}
