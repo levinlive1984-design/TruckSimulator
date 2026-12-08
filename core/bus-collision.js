@@ -1,0 +1,19 @@
+/* RC24: collision footprint from the same exterior triangles rendered by the bus.
+ * Static shell + four wheel hulls, clipped to obstacle height. No trailer geometry.
+ * Local coordinates match buildTruck(): +Z forward, +X left. */
+(function(g,f){const api=f();if(typeof module==='object'&&module.exports)module.exports=api;else g.TruckBusCollision=api})(globalThis,function(){'use strict';
+const EPS=1e-8;
+function hull(points){const p=points.sort((a,b)=>a[0]-b[0]||a[1]-b[1]).filter((a,i,p)=>!i||a[0]!==p[i-1][0]||a[1]!==p[i-1][1]);if(p.length<3)return [];const cross=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);const half=seq=>{const r=[];for(const x of seq){while(r.length>1&&cross(r.at(-2),r.at(-1),x)<=EPS)r.pop();r.push(x)}return r};const lo=half(p),hi=half([...p].reverse());return lo.slice(0,-1).concat(hi.slice(0,-1));}
+function clipped(face,h,out){for(let i=0;i<face.length;i++){const a=face[i],b=face[(i+1)%face.length];if(a[1]<=h)out.push([a[0],a[2]]);if((a[1]<h&&b[1]>h)||(a[1]>h&&b[1]<h)){const t=(h-a[1])/(b[1]-a[1]);out.push([a[0]+t*(b[0]-a[0]),a[2]+t*(b[2]-a[2])]);}}}
+function overlap(a,b){for(const p of [a,b])for(let i=0;i<p.length;i++){const x=p[(i+1)%p.length][0]-p[i][0],z=p[(i+1)%p.length][1]-p[i][1];let amin=Infinity,amax=-Infinity,bmin=Infinity,bmax=-Infinity;for(const q of a){const v=q[0]*z-q[1]*x;amin=Math.min(amin,v);amax=Math.max(amax,v)}for(const q of b){const v=q[0]*z-q[1]*x;bmin=Math.min(bmin,v);bmax=Math.max(bmax,v)}if(amax<=bmin+EPS||bmax<=amin+EPS)return false;}return true;}
+function pointSegment(p,a,b){const x=b[0]-a[0],z=b[1]-a[1],t=Math.max(0,Math.min(1,((p[0]-a[0])*x+(p[1]-a[1])*z)/(x*x+z*z||1)));return Math.hypot(p[0]-a[0]-t*x,p[1]-a[1]-t*z);}
+function gap(a,b){if(overlap(a,b))return 0;let d=Infinity;for(const [p,q] of [[a,b],[b,a]])for(const v of p)for(let i=0;i<q.length;i++)d=Math.min(d,pointSegment(v,q[i],q[(i+1)%q.length]));return d;}
+function create(faces,P){if(!Array.isArray(faces)||!faces.length)throw Error('bus exterior missing');const groups=new Map();for(const f of faces){const rear=f.v.every(p=>Math.abs(p[0])>=.85&&Math.abs(p[2])<=.491&&p[1]<=.981);const pivot=f.wheel||null,key=pivot?'front:'+pivot[0]:rear?'rear:'+Math.sign(f.v[0][0]):'shell';if(!groups.has(key))groups.set(key,{pivot,faces:[]});groups.get(key).faces.push(f.v);}
+const cache=new Map();function slice(h){h=Math.min(3.345,Number.isFinite(h)?Math.max(0,h):3.345);if(!cache.has(h)){const polys=[];for(const {pivot,faces} of groups.values()){const points=[];for(const f of faces)clipped(f,h,points);const poly=hull(points);if(poly.length>=3)polys.push({pivot,poly});}cache.set(h,polys);}return cache.get(h);}
+function footprints(s,h){const t=s.steer||0,ct=Math.cos(t),st=Math.sin(t);return slice(h).map(({pivot,poly})=>poly.map(([x,z])=>{if(pivot){const dx=x-pivot[0],dz=z-pivot[1];x=pivot[0]+dx*ct-dz*st;z=pivot[1]+dx*st+dz*ct;}const p=P.at(s.x,s.z,s.a,z,-x);return [p.x,p.z]}));}
+function height(o){return Number.isFinite(o.h)?o.h:3.345;}
+function query(s,obstacles,limit=0){let distance=limit,byHeight=new Map();for(const o of obstacles){if(Math.hypot(s.x-o.x,s.z-o.z)>9.1+Math.hypot(o.w,o.l)/2+limit)continue;const h=height(o);if(!byHeight.has(h))byHeight.set(h,footprints(s,h));const b=[[-1,-1],[-1,1],[1,1],[1,-1]].map(([f,r])=>{const p=P.at(o.x,o.z,o.a,f*o.l/2,r*o.w/2);return [p.x,p.z]});for(const a of byHeight.get(h)){if(overlap(a,b))return {hit:o,gap:0};if(limit>0)distance=Math.min(distance,gap(a,b));}}return {hit:null,gap:distance};}
+// Match known render heights, without modifying the original truck stage definitions.
+function stageObstacles(id,obs){return obs.map(o=>id==='NS2'&&o.kind==='corner'||id==='NS5'&&o.kind==='median'?{...o,h:.16}:o);}
+return Object.freeze({footprints,query,stageObstacles});}
+return Object.freeze({create});});
