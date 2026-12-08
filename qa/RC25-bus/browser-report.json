@@ -1,0 +1,672 @@
+{
+  "status": "passed",
+  "checks": [
+    "real WebGL2",
+    "actual bus faces ultra",
+    "mirror size ultra",
+    "actual bus faces high",
+    "mirror size high",
+    "fixed cabin resolution high",
+    "actual bus faces balanced",
+    "mirror size balanced",
+    "fixed cabin resolution balanced",
+    "actual bus faces safe",
+    "mirror size safe",
+    "fixed cabin resolution safe",
+    "actual bus faces emergency",
+    "mirror size emergency",
+    "fixed cabin resolution emergency",
+    "AUTO uses shared kit",
+    "K13 switch",
+    "truck switch",
+    "no page errors"
+  ],
+  "measurements": [
+    {
+      "tier": "ultra",
+      "render": {
+        "mainMs": 16.85200033187866,
+        "mirrorsMs": 751.0859999752045,
+        "lightingMsEstimate": 7.61502697345248,
+        "webglMs": 49.35200033187866,
+        "frames": 2,
+        "mirrorUpdates": 2,
+        "facadeRebuilds": 1,
+        "tier": "ultra",
+        "scene": 7,
+        "staticFaces": 223,
+        "vehicleFaces": 3596,
+        "facadeTiles": 0,
+        "scenery": {
+          "texture": {
+            "eligible": 0,
+            "kept": 0,
+            "essential": 0
+          },
+          "tree": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "scooter": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "lamp": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "window": {
+            "eligible": 0,
+            "kept": 0
+          }
+        },
+        "environmentStreetLamps": {
+          "eligible": 6,
+          "kept": 6
+        },
+        "activeLightSources": 0,
+        "mirrorCapturePasses": 9
+      },
+      "quality": {
+        "tier": "ultra",
+        "webglPixelRatio": 1,
+        "mirrorFrames": 6,
+        "contextLossCount": 0
+      },
+      "mirror": {
+        "level": 7,
+        "stage": "practice",
+        "sceneRevision": 4,
+        "vehicle": {
+          "x": 0,
+          "z": 5,
+          "a": 0,
+          "b": 0
+        },
+        "panes": [
+          {
+            "slot": 0,
+            "stage": 7,
+            "sceneRevision": 4,
+            "frame": 7,
+            "canvas": [
+              240,
+              390
+            ],
+            "camera": {
+              "x": -1.35,
+              "y": 2.25,
+              "z": 13.318000000000001,
+              "a": 3.1745130209103034,
+              "pitch": 0.050093414960113415,
+              "fov": 31
+            }
+          },
+          {
+            "slot": 1,
+            "stage": 7,
+            "sceneRevision": 4,
+            "frame": 7,
+            "canvas": [
+              240,
+              390
+            ],
+            "camera": {
+              "x": 1.48,
+              "y": 2.25,
+              "z": 13.388000000000002,
+              "a": 3.108672286269283,
+              "pitch": 0.1199065850398866,
+              "fov": 31
+            }
+          }
+        ]
+      },
+      "visuals": {
+        "mirrorStride": 1,
+        "mirrorScale": 1.75,
+        "facadeSpan": 2.4,
+        "skyDetails": true,
+        "rainScale": 1,
+        "radarInterval": 80
+      },
+      "vehicle": "TONG_YING_TYM5121EV-6150",
+      "physics": {
+        "length": 11.64,
+        "width": 2.5,
+        "height": 3.345,
+        "wheelbase": 6.15,
+        "track": 2.03,
+        "wheelRadius": 0.49,
+        "frontOverhang": 2.5,
+        "rearOverhang": 2.99,
+        "maxForwardSpeed": 80,
+        "maxReverseSpeed": 8,
+        "acceleration0to100": 27.77777777777778,
+        "minTurningRadius": 9.5677,
+        "maxSteerDeg": 40,
+        "accelerationMps2": 1,
+        "serviceBrakeDecelerationMps2": 1.8,
+        "emergencyBrakeDecelerationMps2": 4.5,
+        "emptyMassKg": 12000
+      }
+    },
+    {
+      "tier": "high",
+      "render": {
+        "mainMs": 7.195854868927413,
+        "mirrorsMs": 643.4340004730225,
+        "lightingMsEstimate": 3.214811872628561,
+        "webglMs": 256.9597566514505,
+        "frames": 5,
+        "mirrorUpdates": 2,
+        "facadeRebuilds": 1,
+        "tier": "high",
+        "scene": 7,
+        "staticFaces": 223,
+        "vehicleFaces": 2828,
+        "facadeTiles": 0,
+        "scenery": {
+          "texture": {
+            "eligible": 0,
+            "kept": 0,
+            "essential": 0
+          },
+          "tree": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "scooter": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "lamp": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "window": {
+            "eligible": 0,
+            "kept": 0
+          }
+        },
+        "environmentStreetLamps": {
+          "eligible": 6,
+          "kept": 6
+        },
+        "activeLightSources": 0,
+        "mirrorCapturePasses": 21
+      },
+      "quality": {
+        "tier": "high",
+        "webglPixelRatio": 1,
+        "mirrorFrames": 18,
+        "contextLossCount": 0
+      },
+      "mirror": {
+        "level": 7,
+        "stage": "practice",
+        "sceneRevision": 5,
+        "vehicle": {
+          "x": 0,
+          "z": 5,
+          "a": 0,
+          "b": 0
+        },
+        "panes": [
+          {
+            "slot": 0,
+            "stage": 7,
+            "sceneRevision": 5,
+            "frame": 16,
+            "canvas": [
+              216,
+              351
+            ],
+            "camera": {
+              "x": -1.35,
+              "y": 2.25,
+              "z": 13.318000000000001,
+              "a": 3.1745130209103034,
+              "pitch": 0.050093414960113415,
+              "fov": 31
+            }
+          },
+          {
+            "slot": 1,
+            "stage": 7,
+            "sceneRevision": 5,
+            "frame": 16,
+            "canvas": [
+              216,
+              351
+            ],
+            "camera": {
+              "x": 1.48,
+              "y": 2.25,
+              "z": 13.388000000000002,
+              "a": 3.108672286269283,
+              "pitch": 0.1199065850398866,
+              "fov": 31
+            }
+          }
+        ]
+      },
+      "visuals": {
+        "mirrorStride": 1,
+        "mirrorScale": 1.35,
+        "facadeSpan": 3.4,
+        "skyDetails": true,
+        "rainScale": 1,
+        "radarInterval": 80
+      },
+      "vehicle": "TONG_YING_TYM5121EV-6150",
+      "physics": {
+        "length": 11.64,
+        "width": 2.5,
+        "height": 3.345,
+        "wheelbase": 6.15,
+        "track": 2.03,
+        "wheelRadius": 0.49,
+        "frontOverhang": 2.5,
+        "rearOverhang": 2.99,
+        "maxForwardSpeed": 80,
+        "maxReverseSpeed": 8,
+        "acceleration0to100": 27.77777777777778,
+        "minTurningRadius": 9.5677,
+        "maxSteerDeg": 40,
+        "accelerationMps2": 1,
+        "serviceBrakeDecelerationMps2": 1.8,
+        "emergencyBrakeDecelerationMps2": 4.5,
+        "emptyMassKg": 12000
+      }
+    },
+    {
+      "tier": "balanced",
+      "render": {
+        "mainMs": 3.3254603167533876,
+        "mirrorsMs": 348.96900002479555,
+        "lightingMsEstimate": 4.8498678276313925,
+        "webglMs": 73.2414098028183,
+        "frames": 3,
+        "mirrorUpdates": 2,
+        "facadeRebuilds": 1,
+        "tier": "balanced",
+        "scene": 7,
+        "staticFaces": 173,
+        "vehicleFaces": 2124,
+        "facadeTiles": 0,
+        "scenery": {
+          "texture": {
+            "eligible": 0,
+            "kept": 0,
+            "essential": 0
+          },
+          "tree": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "scooter": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "lamp": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "window": {
+            "eligible": 0,
+            "kept": 0
+          }
+        },
+        "environmentStreetLamps": {
+          "eligible": 6,
+          "kept": 4
+        },
+        "activeLightSources": 0,
+        "mirrorCapturePasses": 26
+      },
+      "quality": {
+        "tier": "balanced",
+        "webglPixelRatio": 1,
+        "mirrorFrames": 23,
+        "contextLossCount": 0
+      },
+      "mirror": {
+        "level": 7,
+        "stage": "practice",
+        "sceneRevision": 6,
+        "vehicle": {
+          "x": 0,
+          "z": 5,
+          "a": 0,
+          "b": 0
+        },
+        "panes": [
+          {
+            "slot": 0,
+            "stage": 7,
+            "sceneRevision": 6,
+            "frame": 23,
+            "canvas": [
+              195,
+              317
+            ],
+            "camera": {
+              "x": -1.35,
+              "y": 2.25,
+              "z": 13.318000000000001,
+              "a": 3.1745130209103034,
+              "pitch": 0.050093414960113415,
+              "fov": 31
+            }
+          },
+          {
+            "slot": 1,
+            "stage": 7,
+            "sceneRevision": 6,
+            "frame": 23,
+            "canvas": [
+              195,
+              317
+            ],
+            "camera": {
+              "x": 1.48,
+              "y": 2.25,
+              "z": 13.388000000000002,
+              "a": 3.108672286269283,
+              "pitch": 0.1199065850398866,
+              "fov": 31
+            }
+          }
+        ]
+      },
+      "visuals": {
+        "mirrorStride": 2,
+        "mirrorScale": 1.22,
+        "facadeSpan": 5.8,
+        "skyDetails": true,
+        "rainScale": 0.8,
+        "radarInterval": 100
+      },
+      "vehicle": "TONG_YING_TYM5121EV-6150",
+      "physics": {
+        "length": 11.64,
+        "width": 2.5,
+        "height": 3.345,
+        "wheelbase": 6.15,
+        "track": 2.03,
+        "wheelRadius": 0.49,
+        "frontOverhang": 2.5,
+        "rearOverhang": 2.99,
+        "maxForwardSpeed": 80,
+        "maxReverseSpeed": 8,
+        "acceleration0to100": 27.77777777777778,
+        "minTurningRadius": 9.5677,
+        "maxSteerDeg": 40,
+        "accelerationMps2": 1,
+        "serviceBrakeDecelerationMps2": 1.8,
+        "emergencyBrakeDecelerationMps2": 4.5,
+        "emptyMassKg": 12000
+      }
+    },
+    {
+      "tier": "safe",
+      "render": {
+        "mainMs": 1.3596200235804732,
+        "mirrorsMs": 284.06599940299986,
+        "lightingMsEstimate": 1.2089630992916764,
+        "webglMs": 179.24866880629412,
+        "frames": 7,
+        "mirrorUpdates": 2,
+        "facadeRebuilds": 1,
+        "tier": "safe",
+        "scene": 7,
+        "staticFaces": 148,
+        "vehicleFaces": 1868,
+        "facadeTiles": 0,
+        "scenery": {
+          "texture": {
+            "eligible": 0,
+            "kept": 0,
+            "essential": 0
+          },
+          "tree": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "scooter": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "lamp": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "window": {
+            "eligible": 0,
+            "kept": 0
+          }
+        },
+        "environmentStreetLamps": {
+          "eligible": 6,
+          "kept": 3
+        },
+        "activeLightSources": 0,
+        "mirrorCapturePasses": 37
+      },
+      "quality": {
+        "tier": "safe",
+        "webglPixelRatio": 1,
+        "mirrorFrames": 34,
+        "contextLossCount": 0
+      },
+      "mirror": {
+        "level": 7,
+        "stage": "practice",
+        "sceneRevision": 7,
+        "vehicle": {
+          "x": 0,
+          "z": 5,
+          "a": 0,
+          "b": 0
+        },
+        "panes": [
+          {
+            "slot": 0,
+            "stage": 7,
+            "sceneRevision": 7,
+            "frame": 30,
+            "canvas": [
+              192,
+              312
+            ],
+            "camera": {
+              "x": -1.35,
+              "y": 2.25,
+              "z": 13.318000000000001,
+              "a": 3.1745130209103034,
+              "pitch": 0.050093414960113415,
+              "fov": 31
+            }
+          },
+          {
+            "slot": 1,
+            "stage": 7,
+            "sceneRevision": 7,
+            "frame": 30,
+            "canvas": [
+              192,
+              312
+            ],
+            "camera": {
+              "x": 1.48,
+              "y": 2.25,
+              "z": 13.388000000000002,
+              "a": 3.108672286269283,
+              "pitch": 0.1199065850398866,
+              "fov": 31
+            }
+          }
+        ]
+      },
+      "visuals": {
+        "mirrorStride": 3,
+        "mirrorScale": 1.2,
+        "facadeSpan": 11,
+        "skyDetails": false,
+        "rainScale": 0.55,
+        "radarInterval": 140
+      },
+      "vehicle": "TONG_YING_TYM5121EV-6150",
+      "physics": {
+        "length": 11.64,
+        "width": 2.5,
+        "height": 3.345,
+        "wheelbase": 6.15,
+        "track": 2.03,
+        "wheelRadius": 0.49,
+        "frontOverhang": 2.5,
+        "rearOverhang": 2.99,
+        "maxForwardSpeed": 80,
+        "maxReverseSpeed": 8,
+        "acceleration0to100": 27.77777777777778,
+        "minTurningRadius": 9.5677,
+        "maxSteerDeg": 40,
+        "accelerationMps2": 1,
+        "serviceBrakeDecelerationMps2": 1.8,
+        "emergencyBrakeDecelerationMps2": 4.5,
+        "emptyMassKg": 12000
+      }
+    },
+    {
+      "tier": "emergency",
+      "render": {
+        "mainMs": 2.2061284375584833,
+        "mirrorsMs": 649.931999759674,
+        "lightingMsEstimate": 1.8194942916300059,
+        "webglMs": 142.61546107866397,
+        "frames": 10,
+        "mirrorUpdates": 2,
+        "facadeRebuilds": 1,
+        "tier": "emergency",
+        "scene": 7,
+        "staticFaces": 98,
+        "vehicleFaces": 1740,
+        "facadeTiles": 0,
+        "scenery": {
+          "texture": {
+            "eligible": 0,
+            "kept": 0,
+            "essential": 0
+          },
+          "tree": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "scooter": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "lamp": {
+            "eligible": 0,
+            "kept": 0
+          },
+          "window": {
+            "eligible": 0,
+            "kept": 0
+          }
+        },
+        "environmentStreetLamps": {
+          "eligible": 6,
+          "kept": 1
+        },
+        "activeLightSources": 0,
+        "mirrorCapturePasses": 50
+      },
+      "quality": {
+        "tier": "emergency",
+        "webglPixelRatio": 1,
+        "mirrorFrames": 47,
+        "contextLossCount": 0
+      },
+      "mirror": {
+        "level": 7,
+        "stage": "practice",
+        "sceneRevision": 8,
+        "vehicle": {
+          "x": 0,
+          "z": 5,
+          "a": 0,
+          "b": 0
+        },
+        "panes": [
+          {
+            "slot": 0,
+            "stage": 7,
+            "sceneRevision": 8,
+            "frame": 40,
+            "canvas": [
+              189,
+              307
+            ],
+            "camera": {
+              "x": -1.35,
+              "y": 2.25,
+              "z": 13.318000000000001,
+              "a": 3.1745130209103034,
+              "pitch": 0.050093414960113415,
+              "fov": 31
+            }
+          },
+          {
+            "slot": 1,
+            "stage": 7,
+            "sceneRevision": 8,
+            "frame": 40,
+            "canvas": [
+              189,
+              307
+            ],
+            "camera": {
+              "x": 1.48,
+              "y": 2.25,
+              "z": 13.388000000000002,
+              "a": 3.108672286269283,
+              "pitch": 0.1199065850398866,
+              "fov": 31
+            }
+          }
+        ]
+      },
+      "visuals": {
+        "mirrorStride": 4,
+        "mirrorScale": 1.18,
+        "facadeSpan": 20,
+        "skyDetails": false,
+        "rainScale": 0.32,
+        "radarInterval": 190
+      },
+      "vehicle": "TONG_YING_TYM5121EV-6150",
+      "physics": {
+        "length": 11.64,
+        "width": 2.5,
+        "height": 3.345,
+        "wheelbase": 6.15,
+        "track": 2.03,
+        "wheelRadius": 0.49,
+        "frontOverhang": 2.5,
+        "rearOverhang": 2.99,
+        "maxForwardSpeed": 80,
+        "maxReverseSpeed": 8,
+        "acceleration0to100": 27.77777777777778,
+        "minTurningRadius": 9.5677,
+        "maxSteerDeg": 40,
+        "accelerationMps2": 1,
+        "serviceBrakeDecelerationMps2": 1.8,
+        "emergencyBrakeDecelerationMps2": 4.5,
+        "emptyMassKg": 12000
+      }
+    }
+  ],
+  "errors": []
+}
