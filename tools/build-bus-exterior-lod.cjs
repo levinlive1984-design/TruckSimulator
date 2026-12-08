@@ -1,0 +1,16 @@
+'use strict';
+// Derive visual-only wheel LOD from the approved exterior layout. The original
+// ultra faces and all non-wheel polygons are preserved byte-for-byte.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),dir='cabin/TONG_YING_TYM5121EV-6150/';
+const T=require(path.join(root,'cabin/vendor/three.min.js'));
+require(path.join(root,dir+'exterior-faces.js'));
+const full=globalThis.BusExteriorFaces,layout=JSON.parse(fs.readFileSync(path.join(root,dir+'exterior-layout.json'))),groups=layout.parts.filter(p=>p.id.startsWith('assembly-wheel'));
+const round=x=>Math.round(x*1e5)/1e5;
+const transform=p=>new T.Matrix4().compose(new T.Vector3(...p.position),new T.Quaternion().setFromEuler(new T.Euler(...p.rotation.map(x=>x*Math.PI/180))),new T.Vector3(...p.size));
+function wheel(group,segments,lugSegments=segments,lugCount=8,hub=true){const result=[];for(const p of layout.parts.filter(x=>x.parent===group.id)){const lug=/lug\d+$/i.test(p.id);if(lug&&(!lugCount||Number(p.id.slice(-1))%(8/lugCount)))continue;if(!hub&&/hub/i.test(p.id))continue;assert.equal(p.geometry,'cylinder');const g=new T.CylinderGeometry(.5,.5,1,lug?lugSegments:segments),mat=transform(group).multiply(transform(p)),a=g.attributes.position,ix=g.index.array;for(let i=0;i<ix.length;i+=3){const v=[0,1,2].map(j=>new T.Vector3().fromBufferAttribute(a,ix[i+j]).applyMatrix4(mat).toArray().map(round));const f={v,c:p.color};if(group.position[2]>0)f.wheel=[group.position[0],group.position[2]];result.push(f);}g.dispose();}return result;}
+function key(f){return JSON.stringify([f.c,f.wheel||null,f.v.map(x=>x.join(',')).sort()]);}
+const ranges=groups.map(group=>{const original=wheel(group,12),needle=key(original[0]);const start=full.findIndex(f=>key(f)===needle);assert.ok(start>=0,group.id);const actual=full.slice(start,start+original.length);assert.equal(actual.length,original.length);for(let i=0;i<actual.length;i++){const a=actual[i],b=original[i];assert.equal(a.c,b.c);assert.deepEqual(a.wheel,b.wheel);assert.ok(a.v.every(v=>b.v.some(w=>Math.hypot(...v.map((x,j)=>x-w[j]))<.00003)),group.id+" triangle "+i);}return {start,end:start+original.length,group};}).sort((a,b)=>a.start-b.start);
+const profiles={high:[12,6,8,true],balanced:[8,4,4,true],safe:[8,4,0,true],emergency:[8,4,0,false]};const data={};for(const [tier,args] of Object.entries(profiles))data[tier]=ranges.map(r=>[r.start,r.end,wheel(r.group,...args)]);
+const output='/* Generated from approved exterior layout; visual wheel LOD only. */\n(function(g){const ranges='+JSON.stringify(data)+';const cache=new Map();g.BusExteriorLOD=Object.freeze({faces(tier){const full=g.BusExteriorFaces;if(!ranges[tier])return full;if(!cache.has(tier)){const faces=[];let start=0;for(const [a,b,part] of ranges[tier]){faces.push(...full.slice(start,a),...part);start=b;}faces.push(...full.slice(start));cache.set(tier,faces);}return cache.get(tier);}});})(globalThis);\n';
+const out=path.join(root,dir+'exterior-lod.js');if(process.argv.includes('--check'))assert.equal(fs.readFileSync(out,'utf8'),output);else fs.writeFileSync(out,output);require(out);for(const tier of ['ultra',...Object.keys(profiles)])console.log(tier,BusExteriorLOD.faces(tier).length);
