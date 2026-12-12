@@ -8,7 +8,7 @@ const ns2Start={x:58,z:-4.4,a:-Math.PI/2,b:-Math.PI/2,v:0,steer:0};
 const ns2Base=[[-15,55,21,100,10,'shops'],[-17,1.5,14,3,1,'corner'],[26.27,32.25,43.54,56.5,29,'glass'],[28.27,2,39.54,4,.25,'sidewalk'],[26.27,97.54,43.54,24.92,8,'shed'],[59.02,72.79,21.96,24.58,4,'guard'],[59,32.25,22,56.5,16,'office'],[59,2,22,4,.25,'sidewalk']].map(([x,z,w,l,h,kind])=>({x,z,w,l,h,kind,a:0}));
 const ns2Truck=i=>({x:ns2.bayX[i],z:69.9,w:2.55,l:17.2,h:3.85,kind:'parkedtruck',a:0,bay:i});
 function ns2Bounds(p){return p.x>=-24&&p.x<=76&&p.z>=-8&&p.z<=105;}
-function ns2StaticHit(s,obs=ns2Base,pad=0){if(Math.abs(angle(s.a-s.b))>76*Math.PI/180)return true;for(let r of [tractor(s),trailer(s)]){r={...r,w:r.w+2*pad,l:r.l+2*pad};if(corners(r).some(p=>!ns2Bounds(p))||obs.some(o=>overlap(r,o)))return true;}return false;}
+function ns2StaticHit(s,obs=ns2Base,pad=0){if(Math.abs(angle(s.a-s.b))>(Math.PI/2+1e-9))return true;for(let r of [tractor(s),trailer(s)]){r={...r,w:r.w+2*pad,l:r.l+2*pad};if(corners(r).some(p=>!ns2Bounds(p))||obs.some(o=>overlap(r,o)))return true;}return false;}
 function ns2Goal(i){return {x:ns2.bayX[i],z:ns2.stopZ,a:0,id:`NS2-${String(i+1).padStart(2,'0')}`,w:3.6,l:14};}
 function ns2Parked(s,i){let r=rear(s),g=ns2Goal(i);return Math.abs(r.x-g.x)<.43&&Math.abs(r.z-g.z)<.6&&Math.abs(angle(s.b))<.063&&Math.abs(angle(s.a-s.b))<.12&&Math.abs(s.v)<.12;}
 function ns2Witness(i){let s={...ns2Start},path=[s];for(let [d,st] of [...ns2Main,...ns2Prefix,...ns2Plans[i]]){let m=Math.max(1,Math.ceil(Math.abs(d)/.08)),v=Math.sign(d);if(!v)continue;for(let k=0;k<m;k++){s=advance({...s,v,steer:st},{gear:v,throttle:1/(v===1?7:2.65),steer:st/.59},Math.abs(d)/m);path.push(s);}}path[path.length-1]={...s,v:0};return path;}

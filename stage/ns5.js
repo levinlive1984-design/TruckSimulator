@@ -12,7 +12,7 @@ const ns5Base=[rect(-115,-half,10.5,low,31,'building'),rect(-115,-half,high,116,
 const ns5Start={x:52,z:4.5,a:-Math.PI/2,b:-Math.PI/2,v:0,steer:0};
 const ns5Goal={x:-53.55,z:75.63,a:-Math.PI/2,id:'NS5-01',w:3.15,l:18.1};
 const ns5Bounds=p=>p.x>=-115&&p.x<=100&&p.z>=-30&&p.z<=130;
-function ns5Hit(s){if(Math.abs(angle(s.a-s.b))>76*Math.PI/180)return true;return [tractor(s),trailer(s)].some(r=>corners(r).some(p=>!ns5Bounds(p))||ns5Base.some(o=>overlap(r,o)));}
+function ns5Hit(s){if(Math.abs(angle(s.a-s.b))>(Math.PI/2+1e-9))return true;return [tractor(s),trailer(s)].some(r=>corners(r).some(p=>!ns5Bounds(p))||ns5Base.some(o=>overlap(r,o)));}
 function ns5Parked(s){const r=rear(s);return Math.abs(r.x-ns5Goal.x)<.6&&Math.abs(r.z-ns5Goal.z)<.35&&Math.abs(angle(s.b-ns5Goal.a))<.063&&Math.abs(angle(s.a-s.b))<.12&&Math.abs(s.v)<.12;}
 // Inputs use the same arrow keys / Shift micro-throttle / brake and 60 Hz step as normal play.
 const ns5Controls=[[1407,0,1,0.28,false],[224,1,1,0.28,false],[11,0,1,0.28,false],[6,-1,1,0.28,false],[21,0,1,0.28,false],[108,1,1,0.28,false],[307,0,1,0.28,false],[56,-1,1,0.28,false],[797,0,1,0.28,false],[655,0,1,0.28,false],[285,-1,1,0.28,false],[336,0,1,0.28,false],[201,0,1,0.28,false],[31,-1,1,0.28,false],[217,0,1,0.28,false],[37,1,1,0.28,false],[1294,0,1,0.28,false],[30,0,1,0,true],[420,0,-1,0.28,false],[20,0,-1,0,true]];

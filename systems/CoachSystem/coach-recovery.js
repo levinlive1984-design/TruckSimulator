@@ -1,6 +1,6 @@
 /* RC18: isolated articulated-vehicle recovery search. No changes to game physics. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.TruckCoachRecovery=api;})(globalThis,function(){'use strict';
-const DT=1/60, LIMIT=76*Math.PI/180, MAX_TICKS=40000;
+const DT=1/60, LIMIT=(Math.PI/2+1e-9), MAX_TICKS=40000;
 const BOUNDS={NS2:[-24,76,-8,105],NS5:[-115,100,-30,130],DC3:[-110,100,-320,110]};
 const abs=Math.abs, hypot=Math.hypot;
 function append(out,n,u,g,t,b){if(n<=0)return;const last=out.at(-1);if(last&&last[1]===u&&last[2]===g&&last[3]===t&&last[4]===b)last[0]+=n;else out.push([n,u,g,t,b]);}
@@ -15,7 +15,7 @@ function inside(r){const ex=abs(r.cs)*r.hw+abs(r.sn)*r.hl,ez=abs(r.sn)*r.hw+abs(
 function hit(r){return !inside(r)||obstacles.some(o=>overlap(r,o));}
 const motion=mission.create(base).physics.advance;
 function collision(s){const a=axes(base.tractor(s));if(hit(a))return true;if(s.coupling){const b=axes(base.trailer(s)),h=base.hitch(s),dx=h.x-s.coupling.pin.x,dz=h.z-s.coupling.pin.z,yaw=abs(angle(s.a-s.coupling.a));return overlap(a,b)&&(dx*Math.sin(s.coupling.a)+dz*Math.cos(s.coupling.a)<-.001||abs(dx*Math.cos(s.coupling.a)-dz*Math.sin(s.coupling.a))>.35||yaw>12*Math.PI/180);}
-return abs(angle(s.a-s.b))>LIMIT||hit(axes(base.trailer(s)));}
+return abs(angle(s.a-s.b))>LIMIT||base.cabCargoContact(s)||hit(axes(base.trailer(s)));}
 function parked(s){if(s.coupling||abs(s.v)>=.12||abs(angle(s.a-s.b))>.12)return false;if(out){if(collision(s))return false;return [base.tractor(s),base.trailer(s)].every(o=>base.corners(o).every(p=>{const x=p.x-g.x,z=p.z-g.z,f=x*Math.sin(g.a)+z*Math.cos(g.a),r=x*Math.cos(g.a)-z*Math.sin(g.a);return f>=-1e-6&&f<=g.l+1e-6&&abs(r)<=g.w/2+1e-6;}));}const r=base.rear(s),tol=c.stageId==='NS2'?[.43,.6]:c.stageId==='NS5'?[.6,.35]:[.6,.43];return abs(r.x-g.x)<tol[0]&&abs(r.z-g.z)<tol[1]&&abs(angle(s.b-g.a))<.063;}
 return {...base,advance:motion,collision,parked,goal:()=>g,start:()=>c.start};}
 class Heap{constructor(){this.q=[];}push(n){let q=this.q,i=q.length;q.push(n);while(i){let p=(i-1)>>1;if(q[p].f<=n.f)break;q[i]=q[p];i=p;}q[i]=n;}pop(){let q=this.q,r=q[0],v=q.pop();if(q.length){let i=0;while(i*2+1<q.length){let j=i*2+1;if(j+1<q.length&&q[j+1].f<q[j].f)j++;if(q[j].f>=v.f)break;q[i]=q[j];i=j;}q[i]=v;}return r;}get length(){return this.q.length;}}

@@ -58,12 +58,12 @@ function drawInstrument(s){
   const d=svc.displaySurfaces[id];
   d.mesh.visible=s.difficultyMode===0&&s.view===0;
   if(!d.mesh.visible)continue;
-  const warning=id==='angle'&&!s.coupling&&Math.abs(Math.round(s.angle))>=45;
-  if(!changed(d,JSON.stringify([label,value,warning])))continue;
+  const warning=id==='angle'&&!s.coupling&&Number.isFinite(s.angle)?globalThis.Physics.articulationWarning(s.angle*Math.PI/180):null;
+  if(!changed(d,JSON.stringify([label,value,warning?.tier])))continue;
   const x=context(d.canvas),[w,h]=size(d.canvas);x.clearRect(0,0,w,h);
   x.fillStyle='#152a40';x.fillRect(0,0,w,h);
   x.fillStyle='#b6d4e0';x.textAlign='center';x.font='bold 72px "Microsoft JhengHei",sans-serif';x.fillText(label,w/2,82);
-  x.fillStyle=id==='angle'&&!s.coupling&&Math.abs(Math.round(s.angle))>=45?'#ff6f70':'#f4ffff';x.font='bold 130px system-ui';x.fillText(value,w/2,210);
+  x.fillStyle=warning?.tier?warning.color:'#f4ffff';x.font='bold 130px system-ui';x.fillText(value,w/2,210);
   d.texture.needsUpdate=true;
  }
 }
